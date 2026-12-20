@@ -4,6 +4,10 @@ A personal expense tracker API built with FastAPI. Users can register, log in, a
 
 Data is stored in PostgreSQL through SQLAlchemy.
 
+Live API: https://expense-tracker-api-iq4v.onrender.com
+
+Interactive docs: https://expense-tracker-api-iq4v.onrender.com/docs
+
 ## Features
 
 - Register and log in with JWT authentication
